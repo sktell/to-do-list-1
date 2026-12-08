@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+android/
+ios/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs / misc
+npm-debug.*
+*.log
+.DS_Store

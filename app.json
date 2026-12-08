@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "To Do List (임시)",
+    "slug": "to-do-list-temp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "todolisttemp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.todolist.temp"
+    },
+    "android": {
+      "package": "com.todolist.temp",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "color": "#4F46E5"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
