@@ -42,6 +42,19 @@ npm run ios          # iOS에서 실행 (macOS 필요)
 npm run typecheck    # TypeScript 타입 검사
 ```
 
+### 휴대폰에서 실행하기 (GitHub Codespaces, 로컬 터미널 없이)
+
+1. 저장소의 Code → Codespaces에서 작업 브랜치로 codespace 생성 (2코어면 충분)
+2. Expo 로그인: expo.dev → Account settings → Access tokens에서 토큰 생성 후,
+   GitHub Settings → Codespaces → Secrets에 `EXPO_TOKEN`으로 저장하고 codespace 재시작
+   (Codespaces에서는 브라우저 로그인이 localhost 콜백 때문에 실패한다)
+3. 터미널에서 `npm install` → `npx expo whoami`로 로그인 확인 → `npx expo start --tunnel`
+4. 휴대폰 Expo Go(최신 버전)로 QR 스캔
+
+- 같은 Wi-Fi가 아니므로 `--tunnel`이 필요하다. 로그인 없이 `--tunnel ngrok`도 가능하지만 연결이 불안정했다.
+- 브라우저(웹)로는 열리지 않는다 (`react-native-web` 미설치). 휴대폰으로만 확인한다.
+- 터널이 계속 실패하면 `npx eas-cli@latest build -p android --profile preview`로 APK를 만들어 설치한다.
+
 ## 폴더 구조
 
 ```

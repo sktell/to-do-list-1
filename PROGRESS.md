@@ -17,7 +17,10 @@
 - [x] `CLAUDE.md` 작성 (기술 스택, 폴더 구조, 네이밍 규칙, 커밋 태그 규칙)
 - [x] `PROGRESS.md` 작성 (1~12주 체크리스트)
 - [x] TypeScript 타입 검사 및 Android 번들 생성(`expo export`) 확인
-- [ ] 실기기(Expo Go 또는 개발 빌드)에서 3탭 이동 확인 (iOS / Android)
+- [x] Android 실기기(Expo Go, Codespaces + Expo 터널)에서 앱 실행 확인
+- [ ] iOS 실기기(Expo Go)에서 앱 실행 확인
+- [x] 의존성 버전 정리 (react-dom 고정, TypeScript ~6.0.3) — 새 환경 `npm install` 충돌 해결
+- [x] `eas.json` 추가 (preview: Android APK, production)
 - [ ] ESLint + Prettier 설정 및 `lint` 스크립트 추가
 - [ ] Jest(jest-expo) 테스트 환경 구성
 - [ ] 앱 정식 이름 및 번들 ID 확정 (현재 임시값 `com.todolist.temp`)
